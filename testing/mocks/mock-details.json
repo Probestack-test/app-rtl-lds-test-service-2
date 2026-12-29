@@ -1,0 +1,41 @@
+{
+  "artifactId" : "test-service-2",
+  "resourceId" : "6b33ae4e10cf894f1273a5d5",
+  "generatedAt" : "2026-12-29T15:30:15.249091050Z",
+  "mock" : {
+    "id" : "3f585874-c18f-4b12-9226-91d6a209a9b2",
+    "microserviceId" : null,
+    "specMetadataId" : "6b33ae729ba8267e2a928d55",
+    "apiSpecName" : "Test Service 2",
+    "name" : "mock-test-service-2",
+    "mockServiceName" : "mock-test-service-2",
+    "mockServerUrl" : "https://forgesphere.probestack.io/mock-api/v1/api/private-mocks/mock-a7babb8d",
+    "mockUrl" : "mock-a7babb8d",
+    "isPrivate" : true,
+    "delayMs" : 0,
+    "responseLatencyMs" : 0,
+    "requestCount" : 0,
+    "createdAt" : "2026-12-29T14:31:06.573Z",
+    "updatedAt" : "2026-12-29T14:31:06.579Z"
+  },
+  "endpoints" : [ {
+    "id" : "31651cd3-3455-4010-9efe-1f33a56560c8",
+    "isActive" : true,
+    "request" : {
+      "method" : "GET",
+      "path" : "/items",
+      "bodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true
+    },
+    "response" : {
+      "status" : 200,
+      "headers" : {
+        "Content-Type" : "application/json"
+      },
+      "body" : "[\"string\"]",
+      "delayMs" : 0
+    }
+  } ]
+}
