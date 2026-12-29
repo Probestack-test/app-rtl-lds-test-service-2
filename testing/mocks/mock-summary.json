@@ -1,0 +1,7 @@
+{
+  "artifactId" : "test-service-2",
+  "status" : "CREATED",
+  "message" : "Mock collection generated",
+  "endpointCount" : 1,
+  "generatedAt" : "2026-12-29T15:30:15.254207263Z"
+}
